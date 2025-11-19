@@ -1,0 +1,192 @@
+[
+  {
+    "id": 1,
+    "name": "Crème Visage Hydratante",
+    "category": "soin du visage",
+    "price": 19.9,
+    "label": "Nouveau",
+    "image": "assets/images/creme-visage.jpg",
+    "description": "Hydratation légère et non grasse."
+  },
+  {
+    "id": 2,
+    "name": "Shampoing Doux",
+    "category": "cheveux",
+    "price": 12.5,
+    "label": "Bio",
+    "image": "assets/images/shampoing.jpg",
+    "description": "Formule douce pour usage quotidien."
+  },
+  {
+    "id": 3,
+    "name": "Lotion Corps",
+    "category": "corps",
+    "price": 14.0,
+    "label": "",
+    "image": "assets/images/lotion-corps.jpg",
+    "description": "Peau douce et nourrie."
+  },
+
+
+  
+  {
+    "id": 4,
+    "name": "Sérum Vitamine C",
+    "category": "soin du visage",
+    "price": 29.9,
+    "label": "Best Seller",
+    "image": "assets/images/serum-vitc.jpg",
+    "description": "Illumine le teint, réduit les taches et apporte un éclat naturel."
+  },
+  {
+    "id": 5,
+    "name": "Gel Nettoyant Purifiant",
+    "category": "soin du visage",
+    "price": 17.5,
+    "label": "Nouveau",
+    "image": "assets/images/gel-nettoyant.jpg",
+    "description": "Élimine les impuretés tout en respectant la barrière cutanée."
+  },
+  {
+    "id": 6,
+    "name": "Crème Corps Ultra-Nourrissante",
+    "category": "corps",
+    "price": 22.0,
+    "label": "Bio",
+    "image": "assets/images/creme-corps.jpg",
+    "description": "Nutrition intense grâce au beurre de karité et à l’huile d’amande."
+  },
+  {
+    "id": 7,
+    "name": "Gommage Corps au Café",
+    "category": "corps",
+    "price": 18.9,
+    "label": "",
+    "image": "assets/images/gommage-cafe.jpg",
+    "description": "Exfolie en douceur, stimule la circulation et rend la peau lumineuse."
+  },
+  {
+    "id": 8,
+    "name": "Masque Capillaire Réparateur",
+    "category": "cheveux",
+    "price": 24.5,
+    "label": "Top",
+    "image": "assets/images/masque-cheveux.jpg",
+    "description": "Répare les pointes abîmées et renforce les cheveux fragiles."
+  },
+  {
+    "id": 9,
+    "name": "Huile Capillaire Nourrissante",
+    "category": "cheveux",
+    "price": 19.0,
+    "label": "",
+    "image": "assets/images/huile-cheveux.jpg",
+    "description": "Réduit les frisottis, apporte brillance et douceur naturelle."
+  },
+
+
+  
+  {
+    "id": 10,
+    "name": "Mousse Nettoyante Douce",
+    "category": "soin du visage",
+    "price": 16.9,
+    "label": "Nouveau",
+    "image": "assets/images/mousse-nettoyante.jpg",
+    "description": "Nettoie la peau en profondeur tout en respectant son équilibre naturel."
+  },
+  {
+    "id": 11,
+    "name": "Crème Anti-Âge Régénérante",
+    "category": "soin du visage",
+    "price": 34.9,
+    "label": "Premium",
+    "image": "assets/images/creme-antiage.jpg",
+    "description": "Lisse les rides, raffermit la peau et améliore son élasticité."
+  },
+  {
+    "id": 12,
+    "name": "Huile Corps Relaxante à la Lavande",
+    "category": "corps",
+    "price": 21.0,
+    "label": "Bio",
+    "image": "assets/images/huile-lavande.jpg",
+    "description": "Apaise et hydrate la peau tout en procurant une sensation de détente."
+  },
+  {
+    "id": 13,
+    "name": "Brume Corps Parfumée",
+    "category": "corps",
+    "price": 14.9,
+    "label": "",
+    "image": "assets/images/brume-corps.jpg",
+    "description": "Laisse un parfum doux et rafraîchissant tout au long de la journée."
+  },
+  {
+    "id": 14,
+    "name": "Shampoing Réparateur à la Kératine",
+    "category": "cheveux",
+    "price": 18.5,
+    "label": "Best Seller",
+    "image": "assets/images/shampoing-keratine.jpg",
+    "description": "Renforce les fibres capillaires et réduit la casse des cheveux."
+  },
+  {
+    "id": 15,
+    "name": "Spray Anti-Frisottis",
+    "category": "cheveux",
+    "price": 15.0,
+    "label": "",
+    "image": "assets/images/spray-frisottis.jpg",
+    "description": "Discipline les cheveux rebelles et apporte une brillance naturelle."
+  },
+  {
+    "id": 16,
+    "name": "Gel Nettoyant Purifiant",
+    "category": "soin du visage",
+    "price": 17.5,
+    "label": "Nouveau",
+    "image": "assets/images/gel-purifiant.jpg",
+    "description": "Élimine les impuretés et réduit l’excès de sébum pour une peau fraîche et équilibrée."
+  },
+ 
+  {
+    "id": 17,
+    "name": "Beurre Corporel Karité",
+    "category": "corps",
+    "price": 19.0,
+    "label": "Bio",
+    "image": "assets/images/beurre-karite.jpg",
+    "description": "Hydrate intensément même les peaux les plus sèches. Texture riche et nourrissante."
+  },
+  {
+    "id": 18,
+    "name": "Gommage Corps Sucre Vanille",
+    "category": "corps",
+    "price": 15.9,
+    "label": "",
+    "image": "assets/images/gommage-vanille.jpg",
+    "description": "Exfolie en douceur et laisse la peau incroyablement douce et parfumée."
+  },
+  {
+    "id": 19,
+    "name": "Masque Capillaire Nourrissant Coco",
+    "category": "cheveux",
+    "price": 22.0,
+    "label": "Bio",
+    "image": "assets/images/masque-coco.jpg",
+    "description": "Nourrit les cheveux secs et abîmés, leur redonne brillance et souplesse."
+  },
+  {
+    "id": 20,
+    "name": "Sérum Lissant Anti-Frizz",
+    "category": "cheveux",
+    "price": 18.5,
+    "label": "Nouveau",
+    "image": "assets/images/serum-antifrizz.jpg",
+    "description": "Contrôle les frisottis et rend les cheveux doux et lisses instantanément."
+  }
+]
+
+
+

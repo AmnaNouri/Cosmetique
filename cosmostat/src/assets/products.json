@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Crème Visage Hydratante",
+    "category": "soin du visage",
+    "price": 19.9,
+    "label": "Nouveau",
+    "image": "assets/images/creme-visage.jpg",
+    "description": "Hydratation légère et non grasse."
+  },
+  {
+    "id": 2,
+    "name": "Shampoing Doux",
+    "category": "cheveux",
+    "price": 12.5,
+    "label": "Bio",
+    "image": "assets/images/shampoing.jpg",
+    "description": "Formule douce pour usage quotidien."
+  },
+  {
+    "id": 3,
+    "name": "Lotion Corps",
+    "category": "corps",
+    "price": 14.0,
+    "label": "",
+    "image": "assets/images/lotion-corps.jpg",
+    "description": "Peau douce et nourrie."
+  }
+]
